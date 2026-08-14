@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-policy-kit",
+  "version": "0.1.0",
+  "description": "Production hooks, effort routing and cost accounting for Claude Code. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["claude-code", "hooks", "llm", "agents", "policy", "guardrails"]
+}
