@@ -1,5 +1,7 @@
 # claude-code-policy-kit
 
+![tests](https://github.com/Besieno/claude-code-policy-kit/actions/workflows/test.yml/badge.svg)
+
 Production hooks, effort routing and cost accounting for [Claude Code](https://claude.com/claude-code).
 Zero dependencies. Node 20+.
 
